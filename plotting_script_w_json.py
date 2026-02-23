@@ -1,3 +1,10 @@
+"""
+Plotting script for u-CutLang students.
+
+Reads inputs from JSON and produces plots/tables.
+"""
+
+
 import ROOT
 import optparse
 import os
